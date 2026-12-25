@@ -1,0 +1,6 @@
+# Executáveis gerados por odin build / odin run
+/snake
+/snake.bin
+*.dSYM/
+
+.DS_Store
