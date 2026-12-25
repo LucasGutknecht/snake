@@ -211,7 +211,7 @@ main :: proc() {
 	
 	inicia_game()
 	
-	rl.SetTargetFPS(60)
+	rl.SetTargetFPS(FPS)
 	
  	for !rl.WindowShouldClose() {
  		atualizar_desenhar_game()
