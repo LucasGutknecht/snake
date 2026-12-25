@@ -1,6 +1,5 @@
 package main
 
-import "core:os"
 import rl "vendor:raylib"
 
 // Configs
@@ -196,7 +195,7 @@ desenhar_game :: proc() {
 				}
 				
 			} else {
-				GAME_OVER_MESSAGE :: "PRESS [ENTRER] TO PLAY AGAIN"
+				GAME_OVER_MESSAGE :: "PRESS [ENTER] TO PLAY AGAIN"
 				rl.DrawText(GAME_OVER_MESSAGE, rl.GetScreenWidth()/2 - rl.MeasureText(GAME_OVER_MESSAGE, 20)/2, rl.GetScreenHeight()/2 - 50, 20, rl.GRAY)
 			}
 		rl.EndDrawing()	
